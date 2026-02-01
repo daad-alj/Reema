@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reema's COOP Journey ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-sparkles" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="badge">📌 Industrial Engineering Star</div>
+    <h1>Reema’s COOP Journey ✨</h1>
+    <p class="subtitle">
+      From <strong>Daad</strong>, <strong>Lora</strong>, and <strong>Leen</strong> —
+      we’re cheering for you every step of the way 💛
+    </p>
+
+    <div class="hero-card">
+      <div class="hero-left">
+        <h2>Dear Reema,</h2>
+        <p>
+          You’re literally built for this: organized brain, calm energy, and that
+          <span class="highlight">industrial engineering</span> problem-solver mindset 🛠️📊
+        </p>
+
+        <div class="cta-row">
+          <button class="btn" id="confettiBtn">🎉 Tap for support</button>
+          <button class="btn secondary" id="noteBtn">💌 Open a note</button>
+        </div>
+
+        <div class="tiny">
+          Tip: Keep this page open during applications for instant motivation ✨
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="meter">
+          <div class="meter-top">
+            <span>Confidence Meter</span>
+            <span id="meterText">72%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" id="meterFill"></div>
+          </div>
+          <p class="meter-hint">We increase this whenever you need 🤍</p>
+        </div>
+
+        <div class="card mini">
+          <h3>IE Vibes</h3>
+          <ul>
+            <li>⚙️ Optimize everything (including stress)</li>
+            <li>📈 Data-driven queen</li>
+            <li>🧠 Systems thinker = COOP magnet</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid">
+      <article class="card">
+        <h3>COOP Checklist (Cute Edition)</h3>
+        <div class="checklist">
+          <label><input type="checkbox"> CV polished ✨</label>
+          <label><input type="checkbox"> LinkedIn updated 🔗</label>
+          <label><input type="checkbox"> Portfolio / projects ready 📁</label>
+          <label><input type="checkbox"> Companies list made 🏢</label>
+          <label><input type="checkbox"> Email template prepared 💬</label>
+          <label><input type="checkbox"> Interview practice 🎤</label>
+        </div>
+        <p class="tiny">Every check = you’re closer. We’re proud of you already 💛</p>
+      </article>
+
+      <article class="card">
+        <h3>Reema’s Strength Cards</h3>
+        <div class="chips">
+          <button class="chip" data-msg="You’re so consistent. That’s rare and powerful. 🧡">Consistency</button>
+          <button class="chip" data-msg="Your brain is literally made for problem-solving. 🧠⚙️">Problem Solver</button>
+          <button class="chip" data-msg="You learn fast, and you don’t quit. That’s the secret. ✨">Fast Learner</button>
+          <button class="chip" data-msg="Your calm energy makes hard things feel possible. 🤍">Calm Confidence</button>
+          <button class="chip" data-msg="You deserve a place that appreciates your skills. 🌟">Deserving</button>
+        </div>
+        <div class="popup" id="popup" role="status" aria-live="polite"></div>
+      </article>
+
+      <article class="card">
+        <h3>Mini Pep Talk Generator</h3>
+        <p class="tiny">Click the button whenever applying feels heavy.</p>
+        <button class="btn" id="pepBtn">✨ Give me a pep talk</button>
+        <div class="quote" id="quoteBox">“You’ve got this, Reema.”</div>
+      </article>
+    </section>
+
+    <section class="card big">
+      <h3>From Us To You 💌</h3>
+      <p>
+        Reema, the COOP stage can feel like a maze, but you’re not walking it alone.
+        We’re here for late-night edits, interview practice, voice notes, and celebrating every win —
+        even the small ones.
+      </p>
+
+      <div class="signatures">
+        <div class="sig">— Daad 💛</div>
+        <div class="sig">— Lora ✨</div>
+        <div class="sig">— Leen 🌷</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Note Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">A tiny note for Reema 💛</h3>
+      <p>
+        No matter how many applications you send, you’re never “behind.”
+        You’re building momentum. We believe in you, always.
+      </p>
+      <button class="btn secondary" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Made with love for Reema’s COOP journey ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
